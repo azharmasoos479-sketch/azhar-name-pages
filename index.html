@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azhar Technologies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(135deg,#06281f,#0b5d46 55%,#0ea47a);color:#fff;padding:24px}
+.card{max-width:720px;width:100%;text-align:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:28px;padding:56px 32px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.badge{display:inline-block;padding:7px 16px;border-radius:999px;background:rgba(255,255,255,.16);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.02;margin:22px 0 10px;word-break:break-word}
+.domain{font-size:clamp(17px,3vw,22px);opacity:.9;margin:0}
+.brand{margin:30px 0 0;font-size:20px;font-weight:700}
+.tag{opacity:.85;margin:8px 0 0}
+</style>
+</head>
+<body>
+<main class="card">
+<span class="badge">Coming Soon</span>
+<h1 id="name">Azhar Technologies</h1>
+<p class="domain" id="domain"></p>
+<p class="brand">Azhar Technologies</p>
+<p class="tag">A new digital service is on its way.</p>
+</main>
+<script>
+var host=location.hostname;
+var name=host.split('.')[0]||'Azhar Technologies';
+document.getElementById('name').textContent=name;
+document.getElementById('domain').textContent=host;
+document.title=name+' | Azhar Technologies';
+</script>
+</body>
+</html>
